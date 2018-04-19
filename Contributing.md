@@ -1,4 +1,5 @@
 ### Commit Guidelines
+- Angular Commit Guideline 이용
 
 We have very precise rules over how our git commit messages can be formatted. This leads to **more readable messages** that are easy to follow when looking through the project history.
 ### Commit Message Format
