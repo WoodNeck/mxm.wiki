@@ -1,0 +1,47 @@
+This document describes MxM object.
+
+= MxM = 
+* attributes
+{| class="wikitable"
+|-
+! Attribute !! Type !! Description
+|-
+| id || int || mxm's id
+|-
+| created_time || DateTime || dateTime when the mxm is created
+|-
+| clothes || int[] || list of integers, each of which is a component of the mxm
+|- 
+| comment || string || comment by the owner
+|-
+| ratings || int[] || list of integers, each of which is the ID of rating assigned to the mxm
+|-
+| replies || int[] || list of integers, each of which is the ID of reply replied to the mxm
+|-
+| is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation
+|-
+| is_on_evaluation || bool || a boolean value representing whether the mxm is waiting for evaluation
+|}
+
+* JSON format
+    {
+        "id": int,
+        "created_time": dateTime,
+        "clothes": [int, int,..., int],
+        "comment": string,
+        "ratings": [int, int,..., int],
+        "replies": [int, int,..., int],
+        "is_on_recommendation": bool,
+        "is_on_evaluation": bool
+    }
+** example
+    {
+        "id": 1,
+        "created_time": "2018-05-03T08:18:39.099083Z",
+        "clothes": [2, 4],
+        "comment": "How does it look?",
+        "ratings": [1, 4],
+        "replies": [],
+        "is_on_recommendation": false,
+        "is_on_evaluation": true
+    }
