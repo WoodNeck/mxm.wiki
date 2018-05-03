@@ -1,0 +1,23 @@
+This document describes User object.
+
+= User = 
+* attributes
+** id(integer)
+** username(string)
+** mxms(list of integers, each of which is the ID of mxm owned by user)
+** clothes(list of integers, each of which is the ID of clothes owned by user)
+
+* JSON format
+    {
+        "id": int,
+        "username": string,
+        "mxm": [int, int,..., int],
+        "clothes": [int, int,..., int]
+    }
+** example
+    {
+        "id": 1,
+        "username": "Kim",
+        "mxm": [1, 3],
+        "clothes": [2, 4, 7]
+    }
