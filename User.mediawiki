@@ -2,10 +2,18 @@ This document describes User object.
 
 = User = 
 * attributes
-** id(integer)
-** username(string)
-** mxms(list of integers, each of which is the ID of mxm owned by user)
-** clothes(list of integers, each of which is the ID of clothes owned by user)
+{| class="wikitable"
+|-
+! Attribute !! Type !! Description
+|-
+| id || int || user's id
+|-
+| username || string || user's name
+|-
+| mxms || int[] || list of integers, each of which is the ID of mxm owned by the user
+|- 
+| clothes || int[] || list of integers, each of which is the ID of clothes owned by the user
+|}
 
 * JSON format
     {
