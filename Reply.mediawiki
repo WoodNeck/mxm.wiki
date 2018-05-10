@@ -22,7 +22,7 @@ This document describes Reply object.
         "id": int,
         "author" : int,
         "created_time": dateTime,
-        "reply_content": string
+        "reply_content": string,
         "mxm": int
     }
 ** example
