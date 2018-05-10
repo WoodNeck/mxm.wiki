@@ -8,6 +8,8 @@ This document describes MxM object.
 |-
 | id || int || mxm's id
 |-
+| owner || int || owner's id
+|-
 | created_time || DateTime || dateTime when the mxm is created
 |-
 | clothes || int[] || list of integers, each of which is a component of the mxm
@@ -26,6 +28,7 @@ This document describes MxM object.
 * JSON format
     {
         "id": int,
+        "owner" : int,
         "created_time": dateTime,
         "clothes": [int, int,..., int],
         "comment": string,
@@ -37,6 +40,7 @@ This document describes MxM object.
 ** example
     {
         "id": 1,
+        "owner": 1,
         "created_time": "2018-05-03T08:18:39.099083Z",
         "clothes": [2, 4],
         "comment": "How does it look?",
