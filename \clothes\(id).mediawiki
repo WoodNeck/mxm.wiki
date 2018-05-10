@@ -2,6 +2,14 @@ This document describes '/Clothes/(id)' URL.
 
 You can get, modify, or delete specific [[Clothes]] through this URL.
 
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET !! PUT !! DELETE
+|-
+| /clothes/(id) || get specific clothes || modify specific clothes || delete specific clothes
+|}
+
 = Allowed Requests = 
 == GET ==
 * Response : json format of the [[Clothes]] whose id is (id).
