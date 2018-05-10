@@ -6,7 +6,7 @@ This document describes Clothes object.
 |-
 ! Attribute !! Type !! Description
 |-
-| id || int || mxm's id
+| id || int || clothes' id
 |-
 | owner || int || owner's id
 |-
