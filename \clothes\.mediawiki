@@ -1,10 +1,18 @@
-This document describes '/Clothes/' URL.
+This document describes '/clothes/' URL.
 
 You can get list of all [[Clothes]], or create new [[Clothes]] through this URL. 
 
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET !! POST
+|-
+| /clothes/ || get all clothes || create a new clothes
+|}
+
 = Allowed Requests = 
 == GET ==
-* Response : json format of all [[Clothes]]
+* Response : json format of all [[Clothes]].
 * example : 
  http GET http://127.0.0.1:8000/clothes/
 
@@ -22,7 +30,7 @@ You can get list of all [[Clothes]], or create new [[Clothes]] through this URL.
  ]
 
 == POST ==
-* Response : create a [[Clothes]] object as requested, and returns back the json format of requested [[Clothes]]
+* Response : create a [[Clothes]] object as requested, and returns back the requested json format.
 * example : 
  http --form POST http://127.0.0.1:8000/clothes/ owner=1 image@media/jean.jpeg is_wildcard=false tag=2 tag=1
 
