@@ -1,0 +1,47 @@
+This document describes '/Clothes/(id)' URL.
+
+You can get, modify, or delete specific [[Clothes]] through this URL.
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Clothes]] whose id is (id).
+* example : 
+ http GET http://127.0.0.1:8000/clothes/2/
+
+ {
+    "created_time": "2018-05-04T01:57:05.710633Z",
+    "id": 2,
+    "image": "http://127.0.0.1:8000/media/jean_XzHaxzr.jpeg",
+    "is_wildcard": false,
+    "owner": 1,
+    "tag": [
+        1
+    ]
+ }
+
+
+== PUT ==
+* Response : modify the [[Clothes]] whose id is (id) as requested, and returns back the requested json format.
+* example : 
+ http --form PUT http://127.0.0.1:8000/clothes/2/ owner=2 image@media/jean.jpeg is_wildcard=false tag=1 tag=2
+
+ {
+    "created_time": "2018-05-04T01:57:05.710633Z",
+    "id": 2,
+    "image": "http://127.0.0.1:8000/media/jean_dH9oDhr.jpeg",
+    "is_wildcard": false,
+    "owner": 2,
+    "tag": [
+        1,
+        2
+    ]
+ }
+
+== DELETE ==
+* Response : delete the [[Clothes]] whose id is (id), and returns nothing.
+* example : 
+
+ http DELETE http://127.0.0.1:8000/clothes/2/HTTP/1.0 204 No Content
+
+ 
+
