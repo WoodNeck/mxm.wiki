@@ -1,0 +1,35 @@
+This document describes Reply object.
+
+= Reply = 
+* attributes
+{| class="wikitable"
+|-
+! Attribute !! Type !! Description
+|-
+| id || int || reply's id
+|-
+| author || int || author's id
+|-
+| created_time || DateTime || dateTime when the reply is created
+|-
+| reply_content || string || content of the reply
+|- 
+| mxm || id || the id of mxm where the reply is commented
+|}
+
+* JSON format
+    {
+        "id": int,
+        "author" : int,
+        "created_time": dateTime,
+        "reply_content": string
+        "mxm": int
+    }
+** example
+    {
+        "id": 1,
+        "author": 1,
+        "created_time": "2018-05-03T08:18:39.099083Z",
+        "reply_content": "Good!",
+        "mxm" : 2
+    }
