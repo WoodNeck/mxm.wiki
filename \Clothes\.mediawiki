@@ -1,4 +1,5 @@
 This document describes '/Clothes/' URL.
+
 You can get list of all clothes, or create new clothes through this URL. 
 
 = Allowed Requests = 
