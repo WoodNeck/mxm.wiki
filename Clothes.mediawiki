@@ -1,0 +1,39 @@
+This document describes Clothes object.
+
+= Clothes = 
+* attributes
+{| class="wikitable"
+|-
+! Attribute !! Type !! Description
+|-
+| id || int || mxm's id
+|-
+| owner || int || owner's id
+|-
+| created_time || DateTime || dateTime when the mxm is created
+|-
+| image || File || (directory of) image file of clothes
+|- 
+| is_wildcard || bool || whether the clothes is wildcard(which represents any clothes) or not
+|-
+| tag || int[] || list of integers, each of which is the ID of tag of the clothes
+|}
+
+* JSON format
+    {
+        "id": int,
+        "owner" : int,
+        "created_time": dateTime,
+        "image": string
+        "is_wildcard": bool
+        "tag": [int, int..., int]
+    }
+** example
+    {
+        "id": 1,
+        "owner": 1,
+        "created_time": "2018-05-03T08:18:39.099083Z",
+        "image": "http://127.0.0.1:8000/media/jean_XzHaxzr.jpeg",
+        "is_wildcard": false,
+        "tag": [1, 2],
+    }
