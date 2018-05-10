@@ -16,9 +16,9 @@ This document describes MxM object.
 |- 
 | comment || string || comment by the owner
 |-
-| ratings || int[] || list of integers, each of which is the ID of rating assigned to the mxm
+| ratings || int[] || list of integers, each of which is the id of rating assigned to the mxm
 |-
-| replies || int[] || list of integers, each of which is the ID of reply replied to the mxm
+| replies || int[] || list of integers, each of which is the id of reply replied to the mxm
 |-
 | is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation
 |-
