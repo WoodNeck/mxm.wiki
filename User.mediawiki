@@ -4,28 +4,24 @@ This document describes User object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! listed in serializer
 |-
-| id || int || user's id
+| id || int || user's id || true
 |-
-| username || string || user's name
+| username || string || user's name || true
 |-
-| mxms || int[] || list of integers, each of which is the ID of mxm owned by the user
+| mxms || int[] || list of integers, each of which is the ID of mxm owned by the user || false
 |- 
-| clothes || int[] || list of integers, each of which is the ID of clothes owned by the user
+| clothes || int[] || list of integers, each of which is the ID of clothes owned by the user || false
 |}
 
 * JSON format
     {
         "id": int,
-        "username": string,
-        "mxm": [int, int,..., int],
-        "clothes": [int, int,..., int]
+        "username": string
     }
 ** example
     {
         "id": 1,
-        "username": "Kim",
-        "mxm": [1, 3],
-        "clothes": [2, 4, 7]
+        "username": "Kim"
     }
