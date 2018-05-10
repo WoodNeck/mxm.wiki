@@ -10,7 +10,7 @@ This document describes Clothes object.
 |-
 | owner || int || owner's id
 |-
-| created_time || DateTime || dateTime when the mxm is created
+| created_time || DateTime || dateTime when the clothes is created
 |-
 | image || File || (directory of) image file of clothes
 |- 
