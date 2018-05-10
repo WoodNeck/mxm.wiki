@@ -16,7 +16,7 @@ This document describes Clothes object.
 |- 
 | is_wildcard || bool || whether the clothes is wildcard(which represents any clothes) or not
 |-
-| tag || int[] || list of integers, each of which is the ID of tag of the clothes
+| tag || int[] || list of integers, each of which is the id of tag of the clothes
 |}
 
 * JSON format
