@@ -29,7 +29,7 @@ You can get, modify, or delete specific [[Clothes]] through this URL.
 
 
 == PUT ==
-* Response : modify the [[Clothes]] whose id is (id) as requested, and returns back the requested json format.
+* Response : modify the [[Clothes]] whose id is (id) as requested, and returns the json format of modified [[Clothes]].
 * example : 
  http --form PUT http://127.0.0.1:8000/clothes/2/ owner=2 image@media/jean.jpeg is_wildcard=false tag=1 tag=2
 
