@@ -53,7 +53,7 @@ You can get up to 10 of specific [[User]]'s clothes, or create specific [[User]]
 
 
 == POST ==
-* Response : create a [[Clothes]] object as requested with owner=(id), and returns back the requested json format.
+* Response : create a [[Clothes]] object as requested with owner=(id), and returns the json format of newly created [[Clothes]].
 * example : 
  http --form POST http://127.0.0.1:8000/clothes/user=1/page=1/ image@media/jean.jpeg is_wildcard=false tag=1 tag=2
 
