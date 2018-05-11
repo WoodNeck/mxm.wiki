@@ -14,15 +14,15 @@ This document describes MxM object.
 |-
 | clothes || int[] || list of integers, each of which is a component of the mxm
 |- 
-| comment || string || comment by the owner
-|-
-| ratings || int[] || list of integers, each of which is the id of rating assigned to the mxm
-|-
-| replies || int[] || list of integers, each of which is the id of reply replied to the mxm
+| description || string || description written by the owner
 |-
 | is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation
 |-
 | is_on_evaluation || bool || a boolean value representing whether the mxm is waiting for evaluation
+|-
+| average_rating || int || average of the ratings evaluated to the mxm 
+|-
+| num_replies || int || number of replies replied to the mxm
 |}
 
 * JSON format
@@ -32,10 +32,10 @@ This document describes MxM object.
         "created_time": dateTime,
         "clothes": [int, int,..., int],
         "comment": string,
-        "ratings": [int, int,..., int],
-        "replies": [int, int,..., int],
         "is_on_recommendation": bool,
-        "is_on_evaluation": bool
+        "is_on_evaluation": bool,
+        "averatge_rating": int,
+        "num_replies": int
     }
 ** example
     {
@@ -44,8 +44,8 @@ This document describes MxM object.
         "created_time": "2018-05-03T08:18:39.099083Z",
         "clothes": [2, 4],
         "comment": "How does it look?",
-        "ratings": [1, 4],
-        "replies": [],
         "is_on_recommendation": false,
-        "is_on_evaluation": true
+        "is_on_evaluation": true,
+        "average_rating": 3.67,
+        "num_replies": 0
     }
