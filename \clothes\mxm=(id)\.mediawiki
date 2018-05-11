@@ -1,0 +1,54 @@
+This document describes '/clothes/mxm=(id)/' URL.
+
+You can get all clothes composing specific [[MxM]] through this URL.
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET
+|-
+| /clothes/mxm=(id)/ || get all clothes composing specific mxm
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Clothes]] composing mxm whose id is (id)
+* example : 
+ http GET http://127.0.0.1:8000/clothes/mxm=1/
+
+ [
+    {
+        "created_time": "2018-05-11T09:33:09.212249Z",
+        "id": 1,
+        "image": "/media/jean_jVZ8NfT.jpeg",
+        "is_wildcard": false,
+        "owner": 1,
+        "tag": [
+            1
+        ]
+    },
+    {
+        "created_time": "2018-05-04T01:57:15.140207Z",
+        "id": 3,
+        "image": "/media/jean_rAnO22g.jpeg",
+        "is_wildcard": false,
+        "owner": 1,
+        "tag": [
+            2
+        ]
+    },
+    .
+    .
+    .
+    {
+        "created_time": "2018-05-10T15:47:32.308263Z",
+        "id": 12,
+        "image": "/media/jean_kMLXJ0W.jpeg",
+        "is_wildcard": false,
+        "owner": 1,
+        "tag": [
+            1,
+            2
+        ]
+    }
+ ]
