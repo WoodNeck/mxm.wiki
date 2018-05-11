@@ -30,7 +30,7 @@ You can get list of all [[Clothes]], or create new [[Clothes]] through this URL.
  ]
 
 == POST ==
-* Response : create a [[Clothes]] object as requested, and returns back the requested json format.
+* Response : create a [[Clothes]] object as requested, and returns the json format of newly created [[Clothes]].
 * example : 
  http --form POST http://127.0.0.1:8000/clothes/ owner=1 image@media/jean.jpeg is_wildcard=false tag=2 tag=1
 
