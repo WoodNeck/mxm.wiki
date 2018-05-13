@@ -9,37 +9,37 @@ Since the request and response form of other models' RESTful API is really simil
 |-
 ! Model !! URL !! GET !! POST !! PUT !! DELETE
 |-
-| [[User]] || /login/ || - || log in || - || -
+| [[User]] || /api/login/ || - || log in || - || -
 |-
-| - || /users/ || get all users || - || - || -
+| - || /api/users/ || get all users || - || - || -
 |-
-| - || /users/(id) || get specific user || - || - || -
+| - || /api/users/(id) || get specific user || - || - || -
 |-
-| [[MxM]] || /mxms/ || get all mxms || create new mxm || - || -
+| [[MxM]] || /api/mxms/ || get all mxms || create new mxm || - || -
 |-
-| - || /mxms/(id) || get specific mxm || - || modify specific mxm || delete specific mxm
+| - || /api/mxms/(id) || get specific mxm || - || modify specific mxm || delete specific mxm
 |-
-| - || /mxms/user=(id)/page=(page) || get up to 5 of specific user's mxms || create specific user's new mxm || - || -
+| - || /api/mxms/user=(id)/page=(page) || get up to 5 of specific user's mxms || create specific user's new mxm || - || -
 |-
-| [[Clothes]] || [[\clothes\|/clothes/]] || get all clothes || create new clothes || - || -
+| [[Clothes]] || [[\api\clothes\|/api/clothes/]] || get all clothes || create new clothes || - || -
 |-
-| - || [[\clothes\(id)\|/clothes/(id)/]] || get specific clothes || - || modify specific clothes || delete specific clothes
+| - || [[\api\clothes\(id)\|/api/clothes/(id)/]] || get specific clothes || - || modify specific clothes || delete specific clothes
 |-
-| - || [[\clothes\mxm=(id)\|/clothes/mxm=(id)/]] || get all clothes composing specific mxm || - || - || -
+| - || [[\api\clothes\mxm=(id)\|/api/clothes/mxm=(id)/]] || get all clothes composing specific mxm || - || - || -
 |-
-| - || [[\clothes\user=(id)\page=(page)\|/clothes/user=(id)/page=(page)/]] || get up to 10 of specific user's clothes || create specific user's new clothes || - || - 
+| - || [[\api\clothes\user=(id)\page=(page)\|/api/clothes/user=(id)/page=(page)/]] || get up to 10 of specific user's clothes || create specific user's new clothes || - || - 
 |-
-| [[Reply]] || /replies/ || get all replies || create new reply || - || -
+| [[Reply]] || /api/replies/ || get all replies || create new reply || - || -
 |-
-| - || /replies/(id)/ || get specific reply || - || modify specific reply || delete specific reply
+| - || /api/replies/(id)/ || get specific reply || - || modify specific reply || delete specific reply
 |-
-| - || /replies/mxm=(id)/page=(page)/]] || get up to 10 of replies replied to specific mxm || create new reply to specific mxm || - || - 
+| - || /api/replies/mxm=(id)/page=(page)/]] || get up to 10 of replies replied to specific mxm || create new reply to specific mxm || - || - 
 |-
-| [[Rating]] || /ratings/ || get all ratings || create new rating || - || -
+| [[Rating]] || /api/ratings/ || get all ratings || create new rating || - || -
 |-
-| - || /ratings/(id)/ || get specific rating || - || modify specific rating || delete specific rating
+| - || /api/ratings/(id)/ || get specific rating || - || modify specific rating || delete specific rating
 |-
-| - || /ratings/mxm=(id)/page=(page)/]] || get up to 10 of ratings evaluated to specific mxm || create new rating to specific mxm || - || - 
+| - || /api/ratings/mxm=(id)/page=(page)/ || get up to 10 of ratings evaluated to specific mxm || create new rating to specific mxm || - || - 
 |-
-| [[Tag]] || /tag/ || get all tags || create new tag || - || - 
+| [[Tag]] || /api/tag/ || get all tags || create new tag || - || - 
 |}
