@@ -1,0 +1,50 @@
+This document describes '/api/replies/(id)/' URL.
+
+You can get, modify, or delete specific [[Reply]] through this URL.
+
+= [[RESTful API]] =
+{| class="wikitable"
+|-
+! URL !! GET !! PUT !! DELETE
+|-
+| /api/replies/(id) || get specific reply || modify specific reply || delete specific reply
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Reply]] whose id is (id).
+* example : 
+ http GET 127.0.0.1:8000/api/replies/15/
+
+ {
+    "author": 2,
+    "created_time": "2018-05-13T23:43:12.777083Z",
+    "id": 15,
+    "mxm": 1,
+    "reply_content": "Good!"
+ }
+
+
+== PUT ==
+* Response : modify the [[MxM]] whose id is (id) as requested, and returns the json format of modified [[MxM]].
+* example : 
+ http PUT 127.0.0.1:8000/api/replies/15/ author=2 reply_content="Nice!"
+
+ {
+    "author": 2,
+    "created_time": "2018-05-13T23:43:12.777083Z",
+    "id": 15,
+    "mxm": 2,
+    "reply_content": "Nice!"
+ }
+
+
+
+== DELETE ==
+* Response : delete the [[Reply]] whose id is (id), and returns nothing.
+* example : 
+
+ http DELETE http://127.0.0.1:8000/api/replies/15/
+
+ 
+
