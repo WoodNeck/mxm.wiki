@@ -12,7 +12,7 @@ You can get list of all [[User]]s through this URL.
 
 = Allowed Requests = 
 == GET ==
-* Response : json format of all [[User]].
+* Response : json format of all [[User]]s.
 * example : 
  http GET 127.0.0.1:8000/api/users/
 
