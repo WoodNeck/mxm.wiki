@@ -1,4 +1,4 @@
-This document describes '/clothes/user=(id)/page=(page)' URL.
+This document describes '/api/clothes/user=(id)/page=(page)' URL.
 
 You can get up to 10 of specific [[User]]'s clothes, or create specific [[User]]'s new [[Clothes]] through this URL.
 
@@ -7,14 +7,14 @@ You can get up to 10 of specific [[User]]'s clothes, or create specific [[User]]
 |-
 ! URL !! GET !! POST
 |-
-| /clothes/user=(id)/page=(page)/ || get up to 10 of specific user's clothes || create specific user's new clothes
+| /api/clothes/user=(id)/page=(page)/ || get up to 10 of specific user's clothes || create specific user's new clothes
 |}
 
 = Allowed Requests = 
 == GET ==
 * Response : json format of the [[Clothes]] whose owner's id is (id), indexing from (page-1)*10 to page*10-1
 * example : 
- http GET http://127.0.0.1:8000/clothes/user=1/page=1/
+ http GET http://127.0.0.1:8000/api/clothes/user=1/page=1/
 
  [
     {
@@ -55,7 +55,7 @@ You can get up to 10 of specific [[User]]'s clothes, or create specific [[User]]
 == POST ==
 * Response : create a [[Clothes]] object as requested with owner=(id), and returns the json format of newly created [[Clothes]].
 * example : 
- http --form POST http://127.0.0.1:8000/clothes/user=1/page=1/ image@media/jean.jpeg is_wildcard=false tag=1 tag=2
+ http --form POST http://127.0.0.1:8000/api/clothes/user=1/page=1/ image@media/jean.jpeg is_wildcard=false tag=1 tag=2
 
  {
     "created_time": "2018-05-10T16:50:30.310416Z",
