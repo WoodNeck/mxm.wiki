@@ -49,7 +49,7 @@ You can get, modify, or delete specific [[Clothes]] through this URL.
 * Response : delete the [[Clothes]] whose id is (id), and returns nothing.
 * example : 
 
- http DELETE http://127.0.0.1:8000/api/clothes/2/HTTP/1.0 204 No Content
+ http DELETE http://127.0.0.1:8000/api/clothes/2/
 
  
 
