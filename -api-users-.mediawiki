@@ -1,0 +1,28 @@
+This document describes '/api/users/' URL.
+
+You can get list of all [[User]] through this URL. 
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET
+|-
+| /api/users/ || get all users
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of all [[User]].
+* example : 
+ http GET 127.0.0.1:8000/api/users/
+
+ [
+    {
+        "id": 1,
+        "username": "Kim"
+    },
+    {
+        "id": 2,
+         "username": "Lee"
+    }
+ ]
