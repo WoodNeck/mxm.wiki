@@ -14,7 +14,7 @@ This document describes MxM object.
 |-
 | clothes || int[] || list of integers, each of which is a component of the mxm || -
 |- 
-| description || string || description written by the owner || ''
+| description || string || description written by the owner || ""
 |-
 | is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation || false
 |-
