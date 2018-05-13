@@ -1,0 +1,61 @@
+This document describes '/api/replies/mxm=(id)/page=(page)/' URL.
+
+You can get up to 10 of [[Reply]]s replied to specific [[MxM]], or create new [[Reply]] to specific [[MxM]] through this URL.
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET !! POST
+|-
+| /api/replies/mxm=(id)/page=(page)/ || get up to 10 of replies replied to specific mxm || create new reply to specific mxm
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Reply]]s replied to [[MxM]] whose id is (id), indexing from (page-1)*10 to page*10-1
+* example : 
+ http GET 127.0.0.1:8000/api/replies/mxm=1/page=1/
+
+ [
+    {
+        "author": 2,
+        "created_time": "2018-05-13T23:42:58.033176Z",
+        "id": 3,
+        "mxm": 1,
+        "reply_content": "Good!"
+    },
+    {
+        "author": 2,
+        "created_time": "2018-05-13T23:43:03.694606Z",
+        "id": 4,
+        "mxm": 1,
+        "reply_content": "Good!"
+    },
+    .
+    .
+    .
+    {
+        "author": 2,
+        "created_time": "2018-05-13T23:43:10.929867Z",
+        "id": 12,
+        "mxm": 1,
+        "reply_content": "Good!"
+    }
+ ]
+
+
+
+== POST ==
+* Response : create a [[Reply]] object as requested with mxm=(id), and returns the json format of newly created [[Reply]].
+* example : 
+ http POST 127.0.0.1:8000/api/replies/mxm=2/page=1/ author=1 reply_content="Nice!"
+
+ {
+    "author": 1,
+    "created_time": "2018-05-13T23:54:50.723853Z",
+    "id": 19,
+    "mxm": 2,
+    "reply_content": "Nice!"
+ }
+
+
