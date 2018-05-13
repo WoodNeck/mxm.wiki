@@ -4,25 +4,25 @@ This document describes MxM object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! Default
 |-
-| id || int || mxm's id
+| id || int || mxm's id || automatically assigned
 |-
-| owner || int || owner's id
+| owner || int || owner's id || 1
 |-
-| created_time || DateTime || dateTime when the mxm is created
+| created_time || DateTime || dateTime when the mxm is created || automatically set as current time
 |-
-| clothes || int[] || list of integers, each of which is a component of the mxm
+| clothes || int[] || list of integers, each of which is a component of the mxm || -
 |- 
-| description || string || description written by the owner
+| description || string || description written by the owner || ''
 |-
-| is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation
+| is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation || false
 |-
-| is_on_evaluation || bool || a boolean value representing whether the mxm is waiting for evaluation
+| is_on_evaluation || bool || a boolean value representing whether the mxm is waiting for evaluation || false
 |-
-| average_rating || int || average of the ratings evaluated to the mxm 
+| average_rating || int || average of the ratings evaluated to the mxm || -(read-only)
 |-
-| num_replies || int || number of replies replied to the mxm
+| num_replies || int || number of replies replied to the mxm || -(read-only)
 |}
 
 * JSON format
