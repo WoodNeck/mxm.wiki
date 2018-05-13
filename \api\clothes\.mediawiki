@@ -1,4 +1,4 @@
-This document describes '/clothes/' URL.
+This document describes '/api/clothes/' URL.
 
 You can get list of all [[Clothes]], or create new [[Clothes]] through this URL. 
 
@@ -7,14 +7,14 @@ You can get list of all [[Clothes]], or create new [[Clothes]] through this URL.
 |-
 ! URL !! GET !! POST
 |-
-| /clothes/ || get all clothes || create a new clothes
+| /api/clothes/ || get all clothes || create a new clothes
 |}
 
 = Allowed Requests = 
 == GET ==
 * Response : json format of all [[Clothes]].
 * example : 
- http GET http://127.0.0.1:8000/clothes/
+ http GET http://127.0.0.1:8000/api/clothes/
 
  [
     {
@@ -32,7 +32,7 @@ You can get list of all [[Clothes]], or create new [[Clothes]] through this URL.
 == POST ==
 * Response : create a [[Clothes]] object as requested, and returns the json format of newly created [[Clothes]].
 * example : 
- http --form POST http://127.0.0.1:8000/clothes/ owner=1 image@media/jean.jpeg is_wildcard=false tag=2 tag=1
+ http --form POST http://127.0.0.1:8000/api/clothes/ owner=1 image@media/jean.jpeg is_wildcard=false tag=2 tag=1
 
  {
     "created_time": "2018-05-10T15:47:32.308263Z",
