@@ -24,6 +24,7 @@ This document describes MxM object.
 |-
 | num_replies || int || number of replies replied to the mxm || -(read-only)
 |}
+note that when mxm is sent to /api/mxms/user=(id)/page=(page)/ with GET method, owner is set to (id)
 
 * JSON format
     {
