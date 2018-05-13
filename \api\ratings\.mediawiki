@@ -1,0 +1,59 @@
+This document describes '/api/ratings/' URL.
+
+You can get list of all [[Rating]]s, or create a new [[Rating]] through this URL. 
+
+= [[RESTful API]] =
+{| class="wikitable"
+|-
+! URL !! GET !! POST
+|-
+| /api/ratings/ || get all ratings || create a new rating
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of all [[Rating]]s.
+* example : 
+ http GET 127.0.0.1:8000/api/ratings/
+
+ [
+    {
+        "author": 1,
+        "created_time": "2018-05-11T09:33:59.844037Z",
+        "id": 1,
+        "mxm": 1,
+        "stars": 3
+    },
+    {
+        "author": 1,
+        "created_time": "2018-05-11T09:34:08.063611Z",
+        "id": 2,
+        "mxm": 1,
+        "stars": 4
+    },
+    .
+    .
+    .
+    {
+        "author": 1,
+        "created_time": "2018-05-13T23:57:34.071129Z",
+        "id": 18,
+        "mxm": 1,
+        "stars": 3
+    }
+ ]
+
+== POST ==
+* Response : create a [[Rating]] object as requested, and returns the json format of newly created [[Rating]].
+* example : 
+ http POST 127.0.0.1:8000/api/ratings/ author=1 stars=3 mxm=1
+
+ {
+    "author": 1,
+    "created_time": "2018-05-13T23:57:34.071129Z",
+    "id": 18,
+    "mxm": 1,
+    "stars": 3
+ }
+
+
