@@ -4,19 +4,19 @@ This document describes Clothes object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! default
 |-
-| id || int || clothes' id
+| id || int || clothes' id || automatically assigned
 |-
-| owner || int || owner's id
+| owner || int || owner's id || 1
 |-
-| created_time || DateTime || dateTime when the clothes are created
+| created_time || DateTime || dateTime when the clothes are created || automatically set as current time
 |-
-| image || File || (directory of) image file of clothes
+| image || File || (directory of) image file of clothes || default image(at media/default_image.jpeg)
 |- 
-| is_wildcard || bool || whether the clothes is wildcard(which represents any clothes) or not
+| is_wildcard || bool || whether the clothes is wildcard(which represents any clothes) or not || false
 |-
-| tag || int[] || list of integers, each of which is the id of tag of the clothes
+| tag || int[] || list of integers, each of which is the id of tag of the clothes || -
 |}
 
 * JSON format
