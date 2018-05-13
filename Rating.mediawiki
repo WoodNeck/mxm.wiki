@@ -16,6 +16,7 @@ This document describes Rating object.
 |- 
 | mxm || id || the id of mxm where the rating is evaluated || 1
 |}
+note that when rating is sent to /api/ratingss/mxm=(id)/page=(page)/ with GET method, mxm is set to (id)
 
 * JSON format
     {
