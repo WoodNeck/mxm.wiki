@@ -4,11 +4,11 @@ This document describes Tag object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! default
 |-
-| type || string || type this tag represents. one of {"Color", "Season", "Texture", "Category"}
+| type || string || type this tag represents. one of {"Color", "Season", "Texture", "Category"} || "Color"
 |-
-| content || string || type attribute of the clothes this tag is tagged
+| content || string || type attribute of the clothes this tag is tagged || ""
 |}
 
 * JSON format
