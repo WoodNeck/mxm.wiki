@@ -1,6 +1,6 @@
 This document describes '/api/users/' URL.
 
-You can get list of all [[User]] through this URL. 
+You can get list of all [[User]]s through this URL. 
 
 = RESTful API =
 {| class="wikitable"
