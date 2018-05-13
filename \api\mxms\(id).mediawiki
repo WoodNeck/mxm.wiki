@@ -1,0 +1,62 @@
+This document describes '/api/mxms/(id)/' URL.
+
+You can get, modify, or delete specific [[MxM]] through this URL.
+
+= [[RESTful API]] =
+{| class="wikitable"
+|-
+! URL !! GET !! PUT !! DELETE
+|-
+| /api/mxms/(id) || get specific mxm || modify specific mxm || delete specific mxm
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[MxM]] whose id is (id).
+* example : 
+ http GET 127.0.0.1:8000/api/mxms/
+
+ {
+    "average_rating": 3.5,
+    "clothes": [
+        1
+    ],
+    "created_time": "2018-05-11T09:33:40.582490Z",
+    "description": "Hello",
+    "id": 1,
+    "is_on_evaluation": true,
+    "is_on_recommendation": false,
+    "num_replies": 0,
+    "owner": 1
+ }
+
+
+== PUT ==
+* Response : modify the [[MxM]] whose id is (id) as requested, and returns the json format of modified [[MxM]].
+* example : 
+ http PUT 127.0.0.1:8000/api/mxms/1/ clothes:=[1,2] description="Hi"
+
+ {
+    "average_rating": 3.5,
+    "clothes": [
+        1,
+        2
+    ],
+    "created_time": "2018-05-11T09:33:40.582490Z",
+    "description": "Hi",
+    "id": 1,
+    "is_on_evaluation": true,
+    "is_on_recommendation": false,
+    "num_replies": 0,
+    "owner": 1
+ }
+
+
+== DELETE ==
+* Response : delete the [[MxM]] whose id is (id), and returns nothing.
+* example : 
+
+ http DELETE http://127.0.0.1:8000/api/mxms/2/
+
+ 
+
