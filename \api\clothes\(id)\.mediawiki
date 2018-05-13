@@ -1,4 +1,4 @@
-This document describes '/clothes/(id)/' URL.
+This document describes '/api/clothes/(id)/' URL.
 
 You can get, modify, or delete specific [[Clothes]] through this URL.
 
@@ -7,14 +7,14 @@ You can get, modify, or delete specific [[Clothes]] through this URL.
 |-
 ! URL !! GET !! PUT !! DELETE
 |-
-| /clothes/(id) || get specific clothes || modify specific clothes || delete specific clothes
+| /api/clothes/(id) || get specific clothes || modify specific clothes || delete specific clothes
 |}
 
 = Allowed Requests = 
 == GET ==
 * Response : json format of the [[Clothes]] whose id is (id).
 * example : 
- http GET http://127.0.0.1:8000/clothes/2/
+ http GET http://127.0.0.1:8000/api/clothes/2/
 
  {
     "created_time": "2018-05-04T01:57:05.710633Z",
@@ -31,7 +31,7 @@ You can get, modify, or delete specific [[Clothes]] through this URL.
 == PUT ==
 * Response : modify the [[Clothes]] whose id is (id) as requested, and returns the json format of modified [[Clothes]].
 * example : 
- http --form PUT http://127.0.0.1:8000/clothes/2/ owner=2 image@media/jean.jpeg is_wildcard=false tag=1 tag=2
+ http --form PUT http://127.0.0.1:8000/api/clothes/2/ owner=2 image@media/jean.jpeg is_wildcard=false tag=1 tag=2
 
  {
     "created_time": "2018-05-04T01:57:05.710633Z",
@@ -49,7 +49,7 @@ You can get, modify, or delete specific [[Clothes]] through this URL.
 * Response : delete the [[Clothes]] whose id is (id), and returns nothing.
 * example : 
 
- http DELETE http://127.0.0.1:8000/clothes/2/HTTP/1.0 204 No Content
+ http DELETE http://127.0.0.1:8000/api/clothes/2/HTTP/1.0 204 No Content
 
  
 
