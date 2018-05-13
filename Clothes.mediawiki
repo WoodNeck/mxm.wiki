@@ -18,6 +18,7 @@ This document describes Clothes object.
 |-
 | tag || int[] || list of integers, each of which is the id of tag of the clothes || -
 |}
+note that when reply is sent to /api/clothes/owner=(id)/page=(page)/ with GET method, owner is set to (id)
 
 * JSON format
     {
