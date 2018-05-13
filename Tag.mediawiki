@@ -1,6 +1,6 @@
 This document describes Tag object.
 
-= Clothes = 
+= Tag = 
 * attributes
 {| class="wikitable"
 |-
