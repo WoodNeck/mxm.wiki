@@ -1,4 +1,4 @@
-This document describes '/clothes/mxm=(id)/' URL.
+This document describes '/api/clothes/mxm=(id)/' URL.
 
 You can get all clothes composing specific [[MxM]] through this URL.
 
@@ -7,14 +7,14 @@ You can get all clothes composing specific [[MxM]] through this URL.
 |-
 ! URL !! GET
 |-
-| /clothes/mxm=(id)/ || get all clothes composing specific mxm
+| /api/clothes/mxm=(id)/ || get all clothes composing specific mxm
 |}
 
 = Allowed Requests = 
 == GET ==
 * Response : json format of the [[Clothes]] composing mxm whose id is (id)
 * example : 
- http GET http://127.0.0.1:8000/clothes/mxm=1/
+ http GET http://127.0.0.1:8000/api/clothes/mxm=1/
 
  [
     {
