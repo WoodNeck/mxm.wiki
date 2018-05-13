@@ -4,17 +4,17 @@ This document describes Reply object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! default
 |-
-| id || int || reply's id
+| id || int || reply's id || automatically assigned
 |-
-| author || int || author's id
+| author || int || author's id || -
 |-
-| created_time || DateTime || dateTime when the reply is created
+| created_time || DateTime || dateTime when the reply is created || automatically set as current time
 |-
-| reply_content || string || content of the reply
+| reply_content || string || content of the reply || ''
 |- 
-| mxm || id || the id of mxm where the reply is commented
+| mxm || id || the id of mxm where the reply is commented || 1<ref>When sent to /api/replies/mxm=(id)/page=(page)/, default value is set to (id))</ref>
 |}
 
 * JSON format
