@@ -12,7 +12,7 @@ You can get up to 5 of specific [[User]]'s [[MxM]]s, or create specific [[User]]
 
 = Allowed Requests = 
 == GET ==
-* Response : json format of the [[MxM]] whose owner's id is (id), indexing from (page-1)*5 to page*5-1
+* Response : json format of the [[MxM]]s whose owner's id is (id), indexing from (page-1)*5 to page*5-1
 * example : 
  http GET http://127.0.0.1:8000/api/mxms/user=1/page=1/
 
