@@ -1,0 +1,23 @@
+This document describes '/api/users/(id)/' URL.
+
+You can get specific [[User]] through this URL. 
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET
+|-
+| /api/users/(id)/ || get specific user
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[User]] whose id is (id).
+* example : 
+
+ http GET 127.0.0.1:8000/api/users/1/
+
+ {
+    "id": 1,
+    "username": "Kim"
+ }
