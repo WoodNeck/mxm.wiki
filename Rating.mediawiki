@@ -4,17 +4,17 @@ This document describes Rating object.
 * attributes
 {| class="wikitable"
 |-
-! Attribute !! Type !! Description
+! Attribute !! Type !! Description !! default
 |-
-| id || int || rating's id
+| id || int || rating's id || automatically assigned
 |-
-| author || int || author's id
+| author || int || author's id || - 
 |-
-| created_time || DateTime || dateTime when the rating is created
+| created_time || DateTime || dateTime when the rating is created || automatically set as current time
 |-
-| stars || int || number of stars the author evaluated
+| stars || int || number of stars the author evaluated || -
 |- 
-| mxm || id || the id of mxm where the rating is evaluated
+| mxm || id || the id of mxm where the rating is evaluated || 1
 |}
 
 * JSON format
