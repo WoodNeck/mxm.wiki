@@ -2,7 +2,7 @@ This document describes '/api/clothes/' URL.
 
 You can get list of all [[Clothes]], or create new [[Clothes]] through this URL. 
 
-= RESTful API =
+= [[RESTful API]] =
 {| class="wikitable"
 |-
 ! URL !! GET !! POST
@@ -10,7 +10,7 @@ You can get list of all [[Clothes]], or create new [[Clothes]] through this URL.
 | /api/clothes/ || get all clothes || create a new clothes
 |}
 
-= [[Allowed Requests]] = 
+= Allowed Requests = 
 == GET ==
 * Response : json format of all [[Clothes]].
 * example : 
