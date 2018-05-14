@@ -2,7 +2,7 @@ This document describes '/api/mxms/user=(id)/page=(page)/' URL.
 
 You can get up to 5 of specific [[User]]'s [[MxM]]s, or create specific [[User]]'s new [[MxM]] through this URL.
 
-= RESTful API =
+= [[RESTful API]] =
 {| class="wikitable"
 |-
 ! URL !! GET !! POST
