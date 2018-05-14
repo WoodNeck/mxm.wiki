@@ -11,15 +11,15 @@ Since the request and response form of other models' RESTful API is really simil
 |-
 | [[User]] || /api/login/ || - || log in || - || -
 |-
-| - || /api/users/ || get all users || - || - || -
+| - || [[\api\users\|/api/users/]] || get all users || - || - || -
 |-
-| - || /api/users/(id) || get specific user || - || - || -
+| - || [[\api\users\(id)\|/api/users/(id)/]] || get specific user || - || - || -
 |-
-| [[MxM]] || /api/mxms/ || get all mxms || create new mxm || - || -
+| [[MxM]] || [[\api\mxms\|/api/mxms/]] || get all mxms || create new mxm || - || -
 |-
-| - || /api/mxms/(id) || get specific mxm || - || modify specific mxm || delete specific mxm
+| - || [[\api\mxms\(id)\|/api/mxms/(id)/]] || get specific mxm || - || modify specific mxm || delete specific mxm
 |-
-| - || /api/mxms/user=(id)/page=(page) || get up to 5 of specific user's mxms || create specific user's new mxm || - || -
+| - || [[\api\mxms\user=(id)\page=(page)\|/api/mxms/user=(id)/page=(page)/]] || get up to 5 of specific user's mxms || create specific user's new mxm || - || -
 |-
 | [[Clothes]] || [[\api\clothes\|/api/clothes/]] || get all clothes || create new clothes || - || -
 |-
@@ -29,17 +29,17 @@ Since the request and response form of other models' RESTful API is really simil
 |-
 | - || [[\api\clothes\user=(id)\page=(page)\|/api/clothes/user=(id)/page=(page)/]] || get up to 10 of specific user's clothes || create specific user's new clothes || - || - 
 |-
-| [[Reply]] || /api/replies/ || get all replies || create new reply || - || -
+| [[Reply]] || [[\api\replies\|/api/replies/]] || get all replies || create new reply || - || -
 |-
-| - || /api/replies/(id)/ || get specific reply || - || modify specific reply || delete specific reply
+| - || [[\api\replies\(id)\|/api/replies/(id)/]] || get specific reply || - || modify specific reply || delete specific reply
 |-
-| - || /api/replies/mxm=(id)/page=(page)/]] || get up to 10 of replies replied to specific mxm || create new reply to specific mxm || - || - 
+| - || [[\api\replies\mxm=(id)\page=(page)\|/api/replies/mxm=(id)/page=(page)/]] || get up to 10 of replies replied to specific mxm || create new reply to specific mxm || - || - 
 |-
-| [[Rating]] || /api/ratings/ || get all ratings || create new rating || - || -
+| [[Rating]] || [[\api\ratings\|/api/ratings/]] || get all ratings || create new rating || - || -
 |-
-| - || /api/ratings/(id)/ || get specific rating || - || modify specific rating || delete specific rating
+| - || [[\api\ratings\(id)\|/api/ratings/(id)/]] || get specific rating || - || modify specific rating || delete specific rating
 |-
-| - || /api/ratings/mxm=(id)/page=(page)/ || get up to 10 of ratings evaluated to specific mxm || create new rating to specific mxm || - || - 
+| - || [[\api\ratings\mxm=(id)\page=(page)\|/api/ratings/mxm=(id)/page=(page)/]] || get up to 10 of ratings evaluated to specific mxm || create new rating to specific mxm || - || - 
 |-
-| [[Tag]] || /api/tag/ || get all tags || create new tag || - || - 
+| [[Tag]] || [[\api\tag\|/api/tag/]] || get all tags || create new tag || - || - 
 |}
