@@ -26,7 +26,7 @@ You can get, modify, or delete specific [[Reply]] through this URL.
 
 
 == PUT ==
-* Response : modify the [[MxM]] whose id is (id) as requested, and returns the json format of modified [[MxM]].
+* Response : modify the [[Reply]] whose id is (id) as requested, and returns the json format of modified [[Reply]].
 * example : 
  http PUT 127.0.0.1:8000/api/replies/15/ author=2 reply_content="Nice!"
 
