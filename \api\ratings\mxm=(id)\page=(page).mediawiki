@@ -1,0 +1,63 @@
+This document describes '/api/ratings/mxm=(id)/page=(page)/' URL.
+
+You can get up to 10 of [[Rating]]s replied to specific [[MxM]], or create new [[Rating]] to specific [[MxM]] through this URL.
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET !! POST
+|-
+| /api/ratings/mxm=(id)/page=(page)/ || get up to 10 of ratings evaluated to specific mxm || create new rating to specific mxm
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Rating]]s evaluated to [[MxM]] whose id is (id), indexing from (page-1)*10 to page*10-1
+* example : 
+ http GET 127.0.0.1:8000/api/ratings/mxm=1/page=1/
+
+ [
+    {
+        "author": 1,
+        "created_time": "2018-05-11T09:33:59.844037Z",
+        "id": 1,
+        "mxm": 1,
+        "stars": 3
+    },
+    {
+        "author": 1,
+        "created_time": "2018-05-11T09:34:08.063611Z",
+        "id": 2,
+        "mxm": 1,
+        "stars": 4
+    },
+    .
+    .
+    .
+    {
+        "author": 2,
+        "created_time": "2018-05-13T23:57:20.541365Z",
+        "id": 10,
+        "mxm": 1,
+        "stars": 4
+    }
+ ]
+
+
+
+
+== POST ==
+* Response : create a [[Rating]] object as requested with mxm=(id), and returns the json format of newly created [[Rating]].
+* example : 
+ http POST 127.0.0.1:8000/api/ratings/mxm=2/page=1/ author=2 stars=5
+
+ {
+    "author": 2,
+    "created_time": "2018-05-14T00:04:37.872208Z",
+    "id": 20,
+    "mxm": 2,
+    "stars": 5
+ }
+
+
+
