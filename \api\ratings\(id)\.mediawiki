@@ -1,0 +1,52 @@
+This document describes '/api/ratings/(id)/' URL.
+
+You can get, modify, or delete specific [[Rating]] through this URL.
+
+= [[RESTful API]] =
+{| class="wikitable"
+|-
+! URL !! GET !! PUT !! DELETE
+|-
+| /api/ratings/(id) || get specific rating || modify specific rating || delete specific rating
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of the [[Rating]] whose id is (id).
+* example : 
+ http GET 127.0.0.1:8000/api/ratings/15/
+
+ {
+    "author": 2,
+    "created_time": "2018-05-13T23:57:26.088914Z",
+    "id": 15,
+    "mxm": 1,
+    "stars": 4
+ }
+
+
+
+== PUT ==
+* Response : modify the [[Rating]] whose id is (id) as requested, and returns the json format of modified [[Rating]].
+* example : 
+ http PUT 127.0.0.1:8000/api/ratings/15/ stars=3 author=2
+
+ {
+    "author": 2,
+    "created_time": "2018-05-13T23:57:26.088914Z",
+    "id": 15,
+    "mxm": 1,
+    "stars": 3
+ }
+
+
+
+
+== DELETE ==
+* Response : delete the [[Rating]] whose id is (id), and returns nothing.
+* example : 
+
+ http DELETE http://127.0.0.1:8000/api/ratings/15/
+
+ 
+
