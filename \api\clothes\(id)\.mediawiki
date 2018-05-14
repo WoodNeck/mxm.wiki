@@ -2,7 +2,7 @@ This document describes '/api/clothes/(id)/' URL.
 
 You can get, modify, or delete specific [[Clothes]] through this URL.
 
-= RESTful API =
+= [[RESTful API]] =
 {| class="wikitable"
 |-
 ! URL !! GET !! PUT !! DELETE
