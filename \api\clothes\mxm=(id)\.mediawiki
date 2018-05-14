@@ -2,7 +2,7 @@ This document describes '/api/clothes/mxm=(id)/' URL.
 
 You can get all clothes composing specific [[MxM]] through this URL.
 
-= RESTful API =
+= [[RESTful API]] =
 {| class="wikitable"
 |-
 ! URL !! GET
