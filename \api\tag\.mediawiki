@@ -1,0 +1,44 @@
+This document describes '/api/tag/' URL.
+
+You can get list of all [[Tag]]s, or create a new [[Tag]] through this URL. 
+
+= [[RESTful API]] =
+{| class="wikitable"
+|-
+! URL !! GET !! POST
+|-
+| /api/tag/ || get all tags || create a new tag
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of all [[Tag]]s.
+* example : 
+ http GET 127.0.0.1:8000/api/tag/
+
+ [
+    {
+        "content": "blue",
+        "type": "Color"
+    },
+    {
+        "content": "winter",
+        "type": "Season"
+    },
+    {
+        "content": "yellow",
+        "type": "Color"
+    }
+ ]
+
+
+== POST ==
+* Response : create a [[Tag]] object as requested, and returns the json format of newly created [[Tag]].
+* example : 
+ http POST 127.0.0.1:8000/api/tag/ type="Texture" content="Wool"
+
+ {
+    "content": "Wool",
+    "type": "Texture"
+ }
+
