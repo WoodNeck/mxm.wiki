@@ -1,5 +1,6 @@
 = Mix X Match =
-== Models ==
+== Backend ==
+=== Models ===
 * [[User]]
 * [[Clothes]]
 * [[Tag]]
@@ -7,7 +8,7 @@
 * [[Reply]]
 * [[Rating]]
 
-== [[RESTful API]] ==
+=== [[RESTful API]] ===
 * [[\api\clothes\]]
 * [[\api\clothes\(id)\]]
 * [[\api\clothes\mxm=(id)\]]
