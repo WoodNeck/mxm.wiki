@@ -1,0 +1,26 @@
+= Mix X Match =
+== Models ==
+* [[User]]
+* [[Clothes]]
+* [[Tag]]
+* [[MxM]]
+* [[Reply]]
+* [[Rating]]
+
+== [[RESTful API]] ==
+* [[\api\clothes\]]
+* [[\api\clothes\(id)\]]
+* [[\api\clothes\mxm=(id)\]]
+* [[\api\clothes\user=(id)\page=(page)\]]
+* [[\api\mxms\]]
+* [[\api\mxms\(id)\]]
+* [[\api\mxms\user=(id)\page=(page)\]]
+* [[\api\ratings\]]
+* [[\api\ratings\(id)\]]
+* [[\api\ratings\mxm=(id)\page=(page)\]]
+* [[\api\replies\]]
+* [[\api\replies\(id)\]]
+* [[\api\replies\mxm=(id)\page=(page)\]]
+* [[\api\tag\]]
+* [[\api\users\]]
+* [[\api\users\(id)\]]
