@@ -1,9 +1,5 @@
 This documents describes RESTful API of backends.
 
-There are independent documents about the RESTful API related with clothes which elaborates its request and response form in more detail, but there aren't with other models yet.
-
-Since the request and response form of other models' RESTful API is really similar to those of Clothes, refer to documents about those of Clothes.
-
 = RESTful API =
 {| class="wikitable"
 |-
