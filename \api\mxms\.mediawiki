@@ -12,7 +12,7 @@ You can get list of all [[MxM]]s, or create a new [[MxM]] through this URL.
 
 = Allowed Requests = 
 == GET ==
-* Response : json format of all [[MxM]]s.
+* Response : json format of all [[MxM]]s(with nested [[Clothes]] serializer).
 * example : 
  http GET 127.0.0.1:8000/api/mxms/
 
