@@ -12,41 +12,36 @@ You can get up to 5 of specific [[User]]'s [[MxM]]s, or create specific [[User]]
 
 = Allowed Requests = 
 == GET ==
-* Response : json format of the [[MxM]]s whose owner's id is (id), indexing from (page-1)*5 to page*5-1
+* Response : json format of the [[MxM]]s(with nested [[Clothes]] serializer) whose owner's id is (id), indexing from (page-1)*5 to page*5-1
 * example : 
  http GET http://127.0.0.1:8000/api/mxms/user=1/page=1/
 
- [
+  [
     {
-        "average_rating": 3.5,
         "clothes": [
-            1
+            2
         ],
-        "created_time": "2018-05-11T09:33:40.582490Z",
-        "description": "Hello",
+        "created_time": "2018-05-29T08:17:01.938517Z",
+        "description": "hello",
         "id": 1,
-        "is_on_evaluation": true,
-        "is_on_recommendation": false,
-        "num_replies": 0,
+        "is_on_evaluation": false,
+        "is_on_recommendation": true,
         "owner": 1
     },
-    .
-    .
-    .
     {
-        "average_rating": 0,
         "clothes": [
-            1
+            2,
+            3
         ],
-        "created_time": "2018-05-11T11:01:07.281171Z",
-        "description": "",
-        "id": 5,
+        "created_time": "2018-05-29T10:19:52.824619Z",
+        "description": "Hello",
+        "id": 3,
         "is_on_evaluation": false,
         "is_on_recommendation": false,
-        "num_replies": 0,
         "owner": 1
     }
  ]
+
 
 
 == POST ==
