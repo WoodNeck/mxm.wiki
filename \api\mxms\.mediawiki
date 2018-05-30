@@ -18,45 +18,53 @@ You can get list of all [[MxM]]s, or create a new [[MxM]] through this URL.
 
  [
     {
-        "average_rating": 3.5,
+        "average_rating": 0,
         "clothes": [
-            1
+            {
+                "created_time": "2018-05-24T08:42:26.465062Z",
+                "id": 2,
+                "image": "http://127.0.0.1:8000/media/jean_2LL6Sms.jpeg",
+                "is_wildcard": false,
+                "owner": 1,
+                "tag": [
+                    3,
+                    20
+                ]
+            }
         ],
-        "created_time": "2018-05-11T09:33:40.582490Z",
-        "description": "Hello",
+        "created_time": "2018-05-29T08:17:01.938517Z",
+        "description": "hello",
         "id": 1,
-        "is_on_evaluation": true,
-        "is_on_recommendation": false,
+        "is_on_evaluation": false,
+        "is_on_recommendation": true,
         "num_replies": 0,
         "owner": 1
     },
     {
         "average_rating": 0,
         "clothes": [
-            2
+            {
+                "created_time": "2018-05-24T08:42:26.465062Z",
+                "id": 2,
+                "image": "http://127.0.0.1:8000/media/jean_2LL6Sms.jpeg",
+                "is_wildcard": false,
+                "owner": 1,
+                "tag": [
+                    3,
+                    20
+                ]
+            }
         ],
-        "created_time": "2018-05-11T09:33:48.776919Z",
-        "description": "Hello",
+        "created_time": "2018-05-29T08:17:57.324261Z",
+        "description": "hi",
         "id": 2,
         "is_on_evaluation": false,
         "is_on_recommendation": true,
-        "num_replies": 2,
-        "owner": 1
-    },
-    {
-        "average_rating": 0,
-        "clothes": [
-            1
-        ],
-        "created_time": "2018-05-11T11:01:07.281171Z",
-        "description": "",
-        "id": 3,
-        "is_on_evaluation": false,
-        "is_on_recommendation": false,
         "num_replies": 0,
-        "owner": 1
+        "owner": 2
     }
  ]
+
 
 
 == POST ==
