@@ -24,14 +24,57 @@ This document describes MxM object.
 |-
 | num_replies || int || number of replies replied to the mxm || -(read-only)
 |}
-note that when mxm is sent to /api/mxms/user=(id)/page=(page)/ with GET method, owner is set to (id)
 
-* JSON format
+note that when mxm is sent to /api/mxms/user=(id)/page=(page)/ with GET method, owner is set to (id).
+
+
+MxM has two representation. One is used only if MxM is called by GET method, and another is used otherwise. The one used in GET method includes nested [[Clothes]] serializer, and another includes just list of IDs of [[Clothes]].
+
+Through this, you need only to call one MxM GET method to render it with clothes in fronend. When you need to create/modify an MxM with existing clothes, you need only to call one MxM POST/PATCH/PUT method.
+
+* JSON format(when called by GET)
     {
         "id": int,
         "owner" : int,
         "created_time": dateTime,
-        "clothes": [int, int,..., int],
+        "clothes": [[Clothes]],
+        "description": string,
+        "is_on_recommendation": bool,
+        "is_on_evaluation": bool,
+        "averatge_rating": int,
+        "num_replies": int
+    }
+** example
+    {
+        "average_rating": 0,
+        "clothes": [
+            {
+                "created_time": "2018-05-24T08:42:26.465062Z",
+                "id": 2,
+                "image": "http://127.0.0.1:8000/media/jean_2LL6Sms.jpeg",
+                "is_wildcard": false,
+                "owner": 1,
+                "tag": [
+                    3,
+                    20
+                ]
+            }
+        ],
+        "created_time": "2018-05-29T08:17:01.938517Z",
+        "description": "hello",
+        "id": 1,
+        "is_on_evaluation": false,
+        "is_on_recommendation": true,
+        "num_replies": 0,
+        "owner": 1
+    }
+
+* JSON format(when called by POST/PATCH/PUT)
+    {
+        "id": int,
+        "owner" : int,
+        "created_time": dateTime,
+        "clothes": [int, int, ..., int],
         "description": string,
         "is_on_recommendation": bool,
         "is_on_evaluation": bool,
