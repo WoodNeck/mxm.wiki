@@ -1,0 +1,22 @@
+This document describes '/api/myid/' URL.
+
+You can get current [[User]]'s information through this URL. 
+
+= RESTful API =
+{| class="wikitable"
+|-
+! URL !! GET
+|-
+| /api/myid/ || get current user
+|}
+
+= Allowed Requests = 
+== GET ==
+* Response : json format of current [[User]].
+* example : 
+ http GET 127.0.0.1:8000/api/myid/
+
+ {
+    "id": 1,
+    "username": "admin"
+ }
