@@ -16,6 +16,8 @@ This document describes MxM object.
 |- 
 | description || string || description written by the owner || ""
 |-
+| clothes_layout || dictionary[] || array of positions and sizes of clothes in mxm || []
+|-
 | is_on_recommendation || bool || a boolean value representing whether the mxm is waiting for recommendation || false
 |-
 | is_on_evaluation || bool || a boolean value representing whether the mxm is waiting for evaluation || false
@@ -27,6 +29,7 @@ This document describes MxM object.
 
 note that when mxm is sent to /api/mxms/user=(id)/page=(page)/ with GET method, owner is set to (id).
 
+clothes_layout represents positions of clothes. It's type is dictionary[], whose element has "x", "y", "w", "h", "i" as keys. Values corresponding to "x", "y" is integers, which are corresponding [[Clothes]]' image's position in MxM. Values corresponding to "w", "h" is also integers, which are corresponding Clothes' image's size in MxM. Value corresponding to "i" is a string, which is an id of corresponding Clothes.
 
 MxM has two representation. One is used only if MxM is called by GET method, and another is used otherwise. The one used in GET method includes nested [[Clothes]] serializer, and another includes just list of IDs of [[Clothes]].
 
@@ -39,6 +42,7 @@ Through this, you need only to call one MxM GET method to render it with clothes
         "created_time": dateTime,
         "clothes": [[Clothes]],
         "description": string,
+        "clothes_layout": [{"x": int, "y": int, "w": int, "h": int, "i": string}, {"x": ...}, ..., {"x": ...}]
         "is_on_recommendation": bool,
         "is_on_evaluation": bool,
         "averatge_rating": int,
@@ -46,27 +50,45 @@ Through this, you need only to call one MxM GET method to render it with clothes
     }
 ** example
     {
-        "average_rating": 0,
+        "id": 1,
+        "owner": 2,
+        "created_time": "2018-06-08T01:53:55.119133Z",
         "clothes": [
             {
-                "created_time": "2018-05-24T08:42:26.465062Z",
-                "id": 2,
-                "image": "http://127.0.0.1:8000/media/jean_2LL6Sms.jpeg",
-                "is_wildcard": false,
+                "id": 1,
                 "owner": 1,
+                "created_time": "2018-06-08T01:52:15.336760Z",
+                "image": "http://127.0.0.1:8000/media/wildcard.jpeg",
+                "is_wildcard": true,
+                "tag": []
+            },
+            {
+                "id": 2,
+                "owner": 1,
+                "created_time": "2018-06-08T01:52:15.353554Z",
+                "image": "http://127.0.0.1:8000/media/wildcard.jpeg",
+                "is_wildcard": true,
                 "tag": [
-                    3,
-                    20
+                    31
+                ]
+            },
+            {
+                "id": 36,
+                "owner": 2,
+                "created_time": "2018-06-08T01:53:23.873782Z",
+                "image": "http://127.0.0.1:8000/media/jean_b2tc662.jpeg",
+                "is_wildcard": false,
+                "tag": [
+                    4
                 ]
             }
         ],
-        "created_time": "2018-05-29T08:17:01.938517Z",
         "description": "hello",
-        "id": 1,
-        "is_on_evaluation": false,
+        "clothes_layout": "[{\"x\":155,\"y\":0,\"w\":49,\"h\":7,\"i\":\"36\",\"moved\":false},{\"x\":148,\"y\":9,\"w\":50,\"h\":6,\"i\":\"1\",\"moved\":false},{\"x\":209,\"y\":10,\"w\":50,\"h\":6,\"i\":\"2\",\"moved\":false}]",
         "is_on_recommendation": true,
-        "num_replies": 0,
-        "owner": 1
+        "is_on_evaluation": false,
+        "average_rating": 0,
+        "num_replies": 0
     }
 
 * JSON format(when called by POST/PATCH/PUT)
@@ -84,12 +106,13 @@ Through this, you need only to call one MxM GET method to render it with clothes
 ** example
     {
         "id": 1,
-        "owner": 1,
-        "created_time": "2018-05-03T08:18:39.099083Z",
-        "clothes": [2, 4],
-        "description": "How does it look?",
-        "is_on_recommendation": false,
-        "is_on_evaluation": true,
-        "average_rating": 3.67,
+        "owner": 2,
+        "created_time": "2018-06-08T01:53:55.119133Z",
+        "clothes": [1, 2, 36],
+        "description": "hello",
+        "clothes_layout": "[{\"x\":155,\"y\":0,\"w\":49,\"h\":7,\"i\":\"36\",\"moved\":false}, {\"x\":148,\"y\":9,\"w\":50,\"h\":6,\"i\":\"1\",\"moved\":false}{\"x\":209,\"y\":10,\"w\":50,\"h\":6,\"i\":\"2\",\"moved\":false}]",
+        "is_on_recommendation": true,
+        "is_on_evaluation": false,
+        "average_rating": 0,
         "num_replies": 0
     }
