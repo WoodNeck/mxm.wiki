@@ -29,7 +29,7 @@ This document describes MxM object.
 
 note that when mxm is sent to /api/mxms/user=(id)/page=(page)/ with GET method, owner is set to (id).
 
-clothes_layout represents positions of clothes. It's type is dictionary[], whose element has "x", "y", "w", "h", "i" as keys. Values corresponding to "x", "y" is integers, which are corresponding [[Clothes]]' image's position in MxM. Values corresponding to "w", "h" is also integers, which are corresponding Clothes' image's size in MxM. Value corresponding to "i" is a string, which is an id of corresponding Clothes.
+clothes_layout represents positions of clothes. It's type is dictionary[], whose element has "x", "y", "w", "h", "i" as keys. Values corresponding to "x", "y" is integers, which are corresponding [[Clothes]]' image's position in MxM. Values corresponding to "w", "h" is also integers, which are corresponding Clothes' image's size in MxM. Value corresponding to "i" is a string, which is an id of corresponding Clothes. For more specific information, visit: [[https://github.com/jbaysolutions/vue-grid-layout]]
 
 MxM has two representation. One is used only if MxM is called by GET method, and another is used otherwise. The one used in GET method includes nested [[Clothes]] serializer, and another includes just list of IDs of [[Clothes]].
 
